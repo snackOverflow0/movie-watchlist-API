@@ -1,0 +1,26 @@
+### GET ALL MOVIES
+GET http://localhost:1029/api/movies
+
+### GET MOVIES BY ID
+GET http://localhost:1029/api/movies/123
+
+### UPLOAD MOVIE 
+POST http://localhost:1029/api/movies
+Content-Type: application/json
+
+{
+  "title": "My name",
+  "genre": "Action"
+}
+
+### UPDATE MOVIE BY ID
+PUT http://localhost:1029/api/movies/123
+Content-Type: application/json
+
+{
+  "title": "My name",
+  "genre": "Action"
+}
+
+### DELETE MOVIE BY ID
+DELETE http://localhost:1029/api/movies/123
