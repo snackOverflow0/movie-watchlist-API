@@ -1,26 +1,28 @@
-### GET ALL MOVIES
-GET http://localhost:1029/api/movies
-
-### GET MOVIES BY ID
-GET http://localhost:1029/api/movies/123
-
-### UPLOAD MOVIE 
-POST http://localhost:1029/api/movies
+### CREATE MOVIE
+POST http://localhost:3000/api/movies
 Content-Type: application/json
 
 {
-  "title": "My name",
-  "genre": "Action"
+  "title": "Kimberly",
+  "genre": "Drama",
+  "rating": 5,
+  "notes" : "OMG SIYA ANG NAG SHOP LIFT"
 }
 
-### UPDATE MOVIE BY ID
-PUT http://localhost:1029/api/movies/123
+### GET ALL
+GET http://localhost:3000/api/movies
+
+### GET ONE
+GET http://localhost:3000/api/movies/1
+
+### UPDATE
+PUT http://localhost:3000/api/movies/1
 Content-Type: application/json
 
 {
-  "title": "My name",
-  "genre": "Action"
+  "id": 1,
+  "watched": 1
 }
 
-### DELETE MOVIE BY ID
-DELETE http://localhost:1029/api/movies/123
+### DELETE
+DELETE http://localhost:3000/api/movies/2
